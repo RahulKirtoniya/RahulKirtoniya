@@ -1,131 +1,146 @@
-<div align="center">
+from pathlib import Path
 
-<h1 align="center">Rahul Kirtoniya</h1>
+readme = r'''<div align="center">
 
-<h3 align="center">Full Stack Engineer | AI & Agentic AI Specialist | Technical Lead</h3>
+# RAHUL KIRTONIYA
 
-<p align="center">
-  Building business applications, SaaS platforms and intelligent systems that automate real-world operations.
-</p>
+### FULL STACK ENGINEER&nbsp; · &nbsp;AI & AGENTIC AI SPECIALIST&nbsp; · &nbsp;TECHNICAL LEAD
 
-<a href="https://rahul-kirtoniya.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&pause=1100&color=22D3EE&center=true&vCenter=true&width=900&lines=Engineering+products+that+solve+real+problems.;Building+AI-powered+and+agentic+systems.;Turning+business+workflows+into+intelligent+automation." alt="Typing introduction"/>
-</a>
+**I build software that moves businesses forward.**
 
-<p>
-  <a href="https://rahul-kirtoniya.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/rahulkirtoniya"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:rahulkirtoniya12@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/RahulKirtoniya"><img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
+Building full-stack products, intelligent automation and AI-powered systems for real-world business operations.
 
-<img src="https://komarev.com/ghpvc/?username=RahulKirtoniya&style=flat-square&color=0891b2&label=PROFILE+VIEWS" alt="Profile views"/>
+<br/>
+
+<a href="https://rahul-kirtoniya.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/rahulkirtoniya"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:rahulkirtoniya12@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/RahulKirtoniya"><img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=RahulKirtoniya&label=PROFILE%20VIEWS&color=0891b2&style=flat-square" alt="Profile views"/>
 
 </div>
 
 ---
 
-## ✦ About Me
-
-I'm a **Full Stack Engineer** focused on building business applications, SaaS products and intelligent automation systems.
-
-I work across the product lifecycle, from understanding business requirements and designing application architecture to developing APIs, building user interfaces, integrating AI capabilities and deploying production systems.
-
-My current focus is **Agentic AI for business operations**: systems that can understand goals, plan tasks, use connected tools and execute multi-step workflows. I aim to help businesses operate more systematically, reduce repetitive manual work and improve consistency, while keeping people involved where judgement, approval or accountability matters.
-
-- Building full stack applications and SaaS products.
-- Integrating AI capabilities into practical business workflows.
-- Developing agentic workflows that coordinate tools and execute defined tasks.
-- Turning operational requirements into maintainable software.
-
-## ✦ What I Build
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◈ Full Stack Products</h3>
-      End-to-end web applications, backend services, APIs, databases and responsive user experiences.
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ Agentic AI Systems</h3>
-      Goal-driven agents, tool calling, task planning and multi-step workflow orchestration.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>◈ Business Automation</h3>
-      Connected workflows that reduce repetitive operations and manual coordination.
-    </td>
-    <td width="50%" valign="top">
-      <h3>◈ SaaS & Cloud</h3>
-      Product architecture, integrations, deployment and cloud-based application delivery.
-    </td>
-  </tr>
-</table>
-
-## ✦ Technology Stack
-
 <div align="center">
 
-<h3>Backend & APIs</h3>
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,mysql" alt="PHP, Laravel, Node.js, Python and MySQL"/>
-</p>
+### ENGINEERING · INTELLIGENCE · AUTOMATION
 
-<h3>Frontend</h3>
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css" alt="React, Next.js, JavaScript, TypeScript, HTML and CSS"/>
-</p>
-
-<h3>Cloud, Tools & Delivery</h3>
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,git,github,githubactions,vercel,netlify" alt="AWS, Git, GitHub, GitHub Actions, Vercel and Netlify"/>
-</p>
+| FULL STACK | AGENTIC AI | SAAS PRODUCTS | BUSINESS AUTOMATION |
+|:---:|:---:|:---:|:---:|
+| End-to-end apps | Goal-driven agents | Product engineering | Intelligent workflows |
 
 </div>
 
-**AI & Automation**
+## ABOUT
 
-`OpenAI API` · `Claude API` · `LLMs` · `Agentic AI` · `AI Agents` · `Tool Calling` · `RAG` · `Prompt Engineering` · `WhatsApp APIs` · `Workflow Automation`
+I'm a **Full Stack Engineer** focused on designing, building and deploying business applications, SaaS products and intelligent automation systems.
 
-## ✦ Agentic AI | From Manual Work to Intelligent Workflows
+I work across the complete product lifecycle: understanding business requirements, designing architecture, developing backend services and user interfaces, integrating AI capabilities and delivering production-ready applications.
 
-I am interested in building AI systems that do more than generate text. Agentic systems can be designed to interpret a business goal, break it into tasks, select and use available tools, coordinate workflows and report outcomes.
+My current focus is **Agentic AI for business operations**. I build towards systems that can understand objectives, plan tasks, use connected tools, coordinate multi-step workflows and execute defined processes with minimal manual intervention.
 
-```text
-BUSINESS OBJECTIVE
-        │
-        ▼
-  UNDERSTAND & PLAN
-        │
-        ▼
-  SELECT TOOLS / APIs
-        │
-        ▼
-  EXECUTE WORKFLOW
-        │
-        ▼
-  VERIFY & HANDLE EXCEPTIONS
-        │
-        ▼
-  REPORT THE OUTCOME
-```
+The goal is simple: help businesses operate more systematically, reduce repetitive work and improve consistency. Human oversight remains important for sensitive decisions, exceptions and approvals.
 
-**Areas of focus**
+## WHAT I BUILD
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ FULL STACK ENGINEERING
+
+Modern web applications, backend services, REST APIs, database architecture and responsive user experiences.
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ AGENTIC AI SYSTEMS
+
+AI agents, tool calling, task planning, multi-step execution and workflow orchestration.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ BUSINESS AUTOMATION
+
+Connected workflows that streamline repetitive operations, customer communication and internal processes.
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ SAAS & CLOUD
+
+Multi-module products, third-party integrations, cloud infrastructure and production deployment.
+
+</td>
+</tr>
+</table>
+
+## TECHNOLOGY STACK
+
+<div align="center">
+
+**BACKEND & DATABASE**
+
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,mysql" alt="PHP, Laravel, Node.js, Python and MySQL"/>
+
+**FRONTEND**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css" alt="React, Next.js, JavaScript, TypeScript, HTML and CSS"/>
+
+**CLOUD & DEVELOPER TOOLS**
+
+<img src="https://skillicons.dev/icons?i=aws,git,github,githubactions,vercel,netlify" alt="AWS, Git, GitHub, GitHub Actions, Vercel and Netlify"/>
+
+</div>
+
+**AI & AUTOMATION**
+
+`OpenAI API` &nbsp; `Claude API` &nbsp; `LLMs` &nbsp; `Agentic AI` &nbsp; `AI Agents` &nbsp; `Tool Calling` &nbsp; `RAG` &nbsp; `Prompt Engineering` &nbsp; `WhatsApp APIs` &nbsp; `Workflow Automation`
+
+## AGENTIC AI
+
+### From manual processes to intelligent execution.
+
+I focus on building AI systems that do more than generate responses. Agentic systems can be designed to interpret a goal, break it into tasks, select available tools, execute workflows and report outcomes.
+
+<div align="center">
+
+| 01 · UNDERSTAND | 02 · PLAN | 03 · CONNECT |
+|:---:|:---:|:---:|
+| Interpret the objective | Break work into tasks | Select tools and APIs |
+| ↓ | ↓ | ↓ |
+| **04 · EXECUTE** | **05 · VERIFY** | **06 · REPORT** |
+| Run the workflow | Check results and exceptions | Return outcomes and status |
+
+</div>
+
+**Core areas**
 
 - Goal-driven task planning and execution.
 - Tool calling and API integrations.
 - Multi-step workflow orchestration.
-- Specialised agents working across defined tasks.
+- Specialised agents coordinating defined tasks.
 - Context retrieval and RAG-based workflows.
-- Monitoring, permissions and exception handling.
+- Permissions, monitoring and exception handling.
 - Human approval for sensitive or high-impact actions.
 
-**The objective:** Help businesses run routine processes in a more systematic way with less manual intervention, without removing necessary human oversight.
+**Business outcome:** Less repetitive manual work, more consistent operations and systematic execution of routine business processes.
 
-## ✦ Selected Projects
+## FEATURED PRODUCTS
 
-### 01 / Shaanark Campus
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / SHAANARK CAMPUS
+
 **School ERP**
 
 A school management platform designed to bring academic and administrative operations into one centralised system.
@@ -133,34 +148,40 @@ A school management platform designed to bring academic and administrative opera
 - Student and school information management.
 - Academic and administrative workflows.
 - Centralised operational information.
-- Digital processes to reduce repetitive administrative work.
+- Digital processes for day-to-day school operations.
 
-`School Management` `ERP` `SaaS`
+`EDTECH` `SCHOOL ERP` `SAAS`
 
----
+</td>
+<td width="50%" valign="top">
 
-### 02 / Shaanark Orbit
-**Social Media Automation SaaS**
+### 02 / SHAANARK ORBIT
 
-An AI-powered platform designed to help businesses and agencies create, manage, approve and publish social media content across connected platforms.
+**Social Media Automation**
 
-- Create content from a single brief.
-- Generate platform-ready copy and creative assets.
-- Adapt content for different social platforms.
-- Organise review and client approval workflows.
-- Automate publishing across connected social accounts.
-- Support agency and multi-client workflows.
+An AI-powered platform for businesses and agencies to create, manage, approve and publish content across connected social platforms.
+
+- Content creation from a single brief.
+- Platform-ready copy and creative assets.
+- Content review and approval workflows.
+- Automated publishing across connected accounts.
+- Agency and multi-client workflows.
+
+`AI` `SOCIAL MEDIA` `AUTOMATION` `SAAS`
+
+<br/>
 
 **Every Brand. Every Platform. One Orbit.**
 
-`Social Media` `Content Automation` `AI` `SaaS`
+</td>
+</tr>
+</table>
 
----
+## SELECTED ENGINEERING PROJECTS
 
-### 03 / Expat Management System
-**Enterprise Management Platform**
+### 03 / EXPAT MANAGEMENT SYSTEM
 
-A platform for managing client records and operational workflows.
+An enterprise platform for managing client records and operational workflows.
 
 - Centralised client records with unique identifiers.
 - Bulk data uploads and exports.
@@ -168,14 +189,11 @@ A platform for managing client records and operational workflows.
 - Task management and workflow visibility.
 - AI-assisted suggestions and categorisation.
 
-`PHP` `MySQL` `JavaScript` `AWS`
+**Stack:** PHP · MySQL · JavaScript · AWS · AI integrations
 
----
+### 04 / WHATSAPP MARKETING AUTOMATION
 
-### 04 / WhatsApp Marketing Automation
-**Business Communication Platform**
-
-A WhatsApp-based platform for customer segmentation, campaign management and communication tracking.
+A business communication platform for customer segmentation, campaign management and WhatsApp message tracking.
 
 - Customer segmentation and targeted campaigns.
 - Bulk WhatsApp messaging.
@@ -183,27 +201,21 @@ A WhatsApp-based platform for customer segmentation, campaign management and com
 - Automated customer classification.
 - Two-way customer communication.
 
-`WhatsApp API` `PHP` `MySQL` `Automation`
+**Stack:** PHP · MySQL · JavaScript · WhatsApp API integrations
 
----
+### 05 / GOVERNMENT & COMPLIANCE SYSTEMS
 
-### 05 / Government & Compliance Systems
-**Administrative Workflow Platforms**
-
-Systems supporting registration, immigration, business services and document clearance processes.
+Administrative platforms supporting registration, immigration, business services and document clearance.
 
 - Registration and client record management.
 - Immigration and work permit workflows.
 - CPR and passport tracking.
 - Business service coordination.
-- Document clearance and compliance workflows.
+- Document clearance and compliance processes.
 
-`PHP` `MySQL` `JavaScript` `API Integration`
+**Stack:** PHP · MySQL · JavaScript · API integrations
 
----
-
-### 06 / AI-Powered Business Automation
-**AI Integration**
+### 06 / AI-POWERED BUSINESS AUTOMATION
 
 Integrating AI capabilities into business applications to support information processing and operational workflows.
 
@@ -213,61 +225,63 @@ Integrating AI capabilities into business applications to support information pr
 - AI-assisted business operations.
 - Workflow-triggered automated actions.
 
-`LLMs` `RAG` `OpenAI` `Claude`
+**Focus:** OpenAI · Claude · LLMs · RAG · AI workflows
 
-## ✦ How I Approach Engineering
+## HOW I ENGINEER
 
-| Stage | Focus |
-|---|---|
-| 01. Discover | Understand the business problem and define requirements. |
-| 02. Architect | Design the application structure, data model and integrations. |
-| 03. Build | Develop backend services, APIs and frontend experiences. |
-| 04. Integrate | Connect external services and relevant AI capabilities. |
-| 05. Automate | Implement workflows with appropriate permissions and safeguards. |
-| 06. Deliver | Test, deploy and monitor production systems. |
-| 07. Improve | Use feedback and operational results to guide improvements. |
+<table>
+<tr><td align="center" width="14%"><b>01</b><br/>DISCOVER</td><td>Understand the business problem, users and requirements.</td></tr>
+<tr><td align="center"><b>02</b><br/>DESIGN</td><td>Define architecture, data models and integration strategy.</td></tr>
+<tr><td align="center"><b>03</b><br/>DEVELOP</td><td>Build backend services, APIs and frontend experiences.</td></tr>
+<tr><td align="center"><b>04</b><br/>INTEGRATE</td><td>Connect third-party services and AI capabilities.</td></tr>
+<tr><td align="center"><b>05</b><br/>AUTOMATE</td><td>Implement reliable workflows with permissions and safeguards.</td></tr>
+<tr><td align="center"><b>06</b><br/>DELIVER</td><td>Test, deploy and monitor production applications.</td></tr>
+<tr><td align="center"><b>07</b><br/>IMPROVE</td><td>Use feedback and operational results to make systems better.</td></tr>
+</table>
 
-## ✦ GitHub Analytics
+## GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=RahulKirtoniya&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RahulKirtoniya&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=RahulKirtoniya&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics"/>
+&nbsp;
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RahulKirtoniya&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=RahulKirtoniya&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RahulKirtoniya&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution graph"/>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=RahulKirtoniya&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
-## ✦ What I Bring
+## CURRENT FOCUS
 
-- End-to-end product development and technical ownership.
-- Backend, frontend and API engineering.
-- AI and Agentic AI integration.
-- Business workflow automation.
-- Database design and system integration.
-- Cloud deployment and CI/CD.
-- Product-focused problem solving.
+<div align="center">
 
-## ✦ Current Focus
+`AGENTIC AI` &nbsp; `AI AGENTS` &nbsp; `WORKFLOW ORCHESTRATION`
 
-`Agentic AI` · `AI Agents` · `Workflow Orchestration` · `LLM Applications` · `RAG` · `SaaS Engineering` · `Business Automation` · `Cloud Architecture`
+`LLM APPLICATIONS` &nbsp; `RAG` &nbsp; `SAAS ENGINEERING`
 
-## ✦ Let's Connect
+`BUSINESS AUTOMATION` &nbsp; `CLOUD ARCHITECTURE`
+
+</div>
+
+## LET'S CONNECT
 
 Interested in building useful products, solving complex business problems or exploring practical applications of AI and automation? Let's connect.
 
 <div align="center">
 
-<a href="https://rahul-kirtoniya.vercel.app/"><img src="https://img.shields.io/badge/Explore%20My%20Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/rahulkirtoniya"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:rahulkirtoniya12@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://rahul-kirtoniya.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/rahulkirtoniya"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:rahulkirtoniya12@gmail.com"><img src="https://img.shields.io/badge/START%20A%20CONVERSATION-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-<br/>
+<br/><br/>
 
-**Build with purpose. Automate with intelligence. Deliver with impact.**
+**BUILD WITH PURPOSE. AUTOMATE WITH INTELLIGENCE. DELIVER WITH IMPACT.**
 
 </div>
+'''
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:06B6D4,50:312E81,100:09090B" width="100%" alt="Footer banner"/>
+path = Path("/mnt/data/README_Rahul_Kirtoniya_Premium.md")
+path.write_text(readme, encoding="utf-8")
+print(f"Created: {path}")
