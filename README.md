@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="./assets/profile-banner.png" width="100%" alt="Abstract neon technology banner"/>
+
+</div>
+
+<div align="center">
+
 # RAHUL KIRTONIYA
 
 ### FULL STACK ENGINEER&nbsp; · &nbsp;AI & AGENTIC AI SPECIALIST&nbsp; · &nbsp;TECHNICAL LEAD
