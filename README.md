@@ -1,6 +1,4 @@
-from pathlib import Path
-
-readme = r'''<div align="center">
+<div align="center">
 
 # RAHUL KIRTONIYA
 
@@ -280,8 +278,3 @@ Interested in building useful products, solving complex business problems or exp
 **BUILD WITH PURPOSE. AUTOMATE WITH INTELLIGENCE. DELIVER WITH IMPACT.**
 
 </div>
-'''
-
-path = Path("/mnt/data/README_Rahul_Kirtoniya_Premium.md")
-path.write_text(readme, encoding="utf-8")
-print(f"Created: {path}")
